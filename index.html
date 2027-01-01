@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="Create a clear, professional CV with SwiFt CV, powered by SwiFt AI.">
+    <title>SwiFt CV — Make your next move</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="SwiFt CV home">
+        <span class="brand-mark">S</span>
+        <span>SwiFt<span class="brand-light">CV</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#plans">Plans</a>
+        <a class="nav-cta" href="https://wa.me/260972000658" target="_blank" rel="noopener noreferrer">Chat with us <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> A smarter start to your job search</p>
+          <h1>Your experience.<br><span>Clearly told.</span></h1>
+          <p class="hero-intro">Turn your work, skills, and ambition into a CV you feel confident sending. Start free, then choose expert polish when you need it.</p>
+          <a class="button button-dark" href="#builder">Build my free CV <span aria-hidden="true">↓</span></a>
+          <p class="micro-copy">No account needed · Your draft stays in this browser</p>
+        </div>
+        <div class="hero-card" aria-label="CV preview illustration">
+          <div class="paper-top"><span></span><span></span><span></span></div>
+          <div class="paper-body">
+            <div class="paper-heading">
+              <div><i></i><i></i></div>
+              <b></b>
+            </div>
+            <div class="paper-columns">
+              <div><i></i><i></i><i></i><i></i><i></i></div>
+              <div><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="floating-note"><span>✦</span> Made to move you forward</div>
+        </div>
+        <div class="hero-footnote">POWERED BY <strong>SwiFt AI</strong></div>
+      </section>
+
+      <section class="steps-section" id="how-it-works">
+        <div class="section-heading">
+          <p class="eyebrow">A better first draft</p>
+          <h2>Good work deserves<br>a good introduction.</h2>
+        </div>
+        <div class="steps">
+          <article><span class="step-number">01</span><h3>Tell us your story</h3><p>Add your experience, education, and the role you want.</p></article>
+          <article><span class="step-number">02</span><h3>Shape your CV</h3><p>Get a clear, organized draft you can review and improve.</p></article>
+          <article><span class="step-number">03</span><h3>Make your next move</h3><p>Print your CV or ask us about a premium review.</p></article>
+        </div>
+      </section>
+
+      <section class="plans-section" id="plans">
+        <div class="plans-intro">
+          <p class="eyebrow">Choose your starting point</p>
+          <h2>One clear next step.</h2>
+          <p>Start with a free draft. Upgrade for a more tailored, human-reviewed finish.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card">
+            <div class="plan-label">START HERE</div>
+            <h3>Starter</h3>
+            <p class="plan-price">Free</p>
+            <p>A straightforward CV draft for getting your information in order.</p>
+            <ul><li>Structured CV layout</li><li>Role-focused draft profile</li><li>Print or save as PDF</li></ul>
+            <a class="button button-outline" href="#builder">Create free CV</a>
+          </article>
+          <article class="plan-card plan-premium">
+            <div class="plan-label">EXTRA POLISH</div>
+            <h3>Premium</h3>
+            <p class="plan-price">Request a quote</p>
+            <p>Get a more tailored CV with professional human review.</p>
+            <ul><li>Polished formatting and editing</li><li>Tailored to your target role</li><li>Scope and revisions agreed upfront</li></ul>
+            <a class="button button-lime" href="https://wa.me/260972000658?text=Hi%20SwiFt%20CV%2C%20I%27d%20like%20to%20ask%20about%20a%20premium%20CV." target="_blank" rel="noopener noreferrer">Ask about Premium <span aria-hidden="true">↗</span></a>
+            <p class="plan-note">A stronger CV can help you present yourself; no CV service can guarantee a job offer.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="builder-section" id="builder">
+        <div class="builder-heading">
+          <p class="eyebrow">Your free starter CV</p>
+          <h2>Let’s put your experience<br>on the page.</h2>
+          <p>Fill in what you can. You can edit the details before printing.</p>
+        </div>
+        <div class="builder-layout">
+          <form id="cv-form">
+            <div class="form-grid">
+              <label>Full name<input name="name" autocomplete="name" required placeholder="e.g. Alex Banda"></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+              <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+260 ..."></label>
+              <label>Target job title<input name="role" required placeholder="e.g. Sales Assistant"></label>
+              <label class="full-width">Work experience <span class="label-hint">One role per line: job title, company, dates, and a result or responsibility.</span><textarea name="experience" rows="4" placeholder="Sales Assistant, ABC Store, 2022–2025 — Helped customers and managed daily stock"></textarea></label>
+              <label>Education<input name="education" placeholder="Qualification, school, year"></label>
+              <label>Key skills <span class="label-hint">Separate skills with commas.</span><input name="skills" placeholder="Customer service, teamwork, Excel"></label>
+            </div>
+            <label class="terms-check"><input name="terms" type="checkbox" required><span>I agree to the <a href="TERMS.md" target="_blank" rel="noopener">Terms and Conditions</a>.</span></label>
+            <div class="form-actions">
+              <button class="button button-dark" type="submit">Generate my free draft <span aria-hidden="true">→</span></button>
+              <button class="button button-print" id="print-cv" type="button" disabled>Print / save PDF</button>
+            </div>
+            <p class="privacy-note">This demo builds your draft in your browser. It does not send or save your information.</p>
+          </form>
+
+          <article class="cv-preview" id="cv-preview" aria-live="polite">
+            <div class="preview-placeholder" id="preview-placeholder">
+              <span class="preview-icon">✳</span>
+              <h3>Your CV will appear here</h3>
+              <p>Complete the form and select “Generate my free draft” to see your preview.</p>
+            </div>
+            <div class="cv-sheet hidden" id="cv-sheet">
+              <div class="cv-header">
+                <h2 id="out-name">Your Name</h2>
+                <p id="out-contact"></p>
+                <p class="cv-target" id="out-role"></p>
+              </div>
+              <section><h3>Profile</h3><p id="out-profile"></p></section>
+              <section><h3>Experience</h3><p class="cv-lines" id="out-experience"></p></section>
+              <section><h3>Education</h3><p id="out-education"></p></section>
+              <section><h3>Skills</h3><p id="out-skills"></p></section>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SwiFt<span class="brand-light">CV</span></span></a>
+      <p>Clearer CVs. More confident next steps.</p>
+      <div><a href="TERMS.md">Terms</a><a href="https://wa.me/260972000658" target="_blank" rel="noopener noreferrer">WhatsApp +260 972 000 658</a></div>
+      <small>© 2027 SwiFt CV · A CV can support your job search, but cannot guarantee employment.</small>
+    </footer>
+  </body>
+</html>
